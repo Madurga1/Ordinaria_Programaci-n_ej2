@@ -26,8 +26,8 @@ public abstract class Coche {
     @Override
     public String toString() {
         return "Marca: " + marca + " | Modelo: " + modelo + " | Matrícula: "
-                + matricula + " | CV: " + cv + " | CC: " + cc + " | Preico: "
-                + precio ;
+                + matricula + " | CV: " + cv + " | CC: " + cc + " | Precio: "
+                + precio + " €";
     }
 
 

@@ -19,7 +19,7 @@ public class TodoTerreno extends Coche {
 
     @Override
     public String toString() {
-        return super.toString() + traccion + "  Tipo: Todo Terreno";
+        return super.toString() + " | Tracción: " + traccion + "x" + traccion + " | Tipo: Todoterreno";
     }
 
     public int getTraccion()  { return traccion; }

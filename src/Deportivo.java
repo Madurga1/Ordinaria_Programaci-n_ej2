@@ -17,6 +17,11 @@ public class Deportivo extends Coche {
     }
 
 
+    @Override
+    public String toString() {
+        return super.toString() + " | Par: " + par + " Nm | Tipo: Deportivo";
+    }
+
     public int getPar()  { return par; }
     public void setPar(int par) { this.par = par; }
 }
